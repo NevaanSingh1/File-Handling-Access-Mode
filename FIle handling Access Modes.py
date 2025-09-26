@@ -1,0 +1,16 @@
+
+file = open("File handling Access Mode.txt", "r")
+print("File is in read mode")
+print(file.read())
+file.close()
+
+file_write = open("File handling Access Mode.txt", "a")
+file_write.write("\nFile is in write mode.....\n")
+file_write.write("Age = 13\n")
+file_write.write("Hobby = Reading books\n")
+file_write.write("Brief Introduction: My name is Roy. I am 13 years old, my favourite subject is History and my hobby is reading books.\n")
+file_write.close()
+file = open("File handling Access Mode.txt", "r")
+print("\nUpdated file contents:")
+print(file.read())
+file.close()

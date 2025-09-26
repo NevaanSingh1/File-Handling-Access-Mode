@@ -1,0 +1,8 @@
+Name = Roy
+Favourite Subject = History
+
+
+File is in write mode.....
+Age = 13
+Hobby = Reading books
+Brief Introduction: My name is Roy. I am 13 years old, my favourite subject is History and my hobby is reading books.
